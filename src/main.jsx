@@ -38,14 +38,49 @@ function App() {
     </header>
     <main>
       <section className="hero section-wrap" id="home">
-        <div className="hero-grid">
-          <div className="hero-copy">
-            <div className="eyebrow"><span className="live-dot"/> JAVA FULL STACK DEVELOPER <span className="eyebrow-line"/></div>
-            <h1>Building digital<br/><span className="serif">experiences</span><br/>that <span className="gradient-text">work.</span></h1>
-            <p className="hero-sub">I’m <strong>Shivam Kumar Singh</strong> — a developer focused on building dependable backend systems and clean, user-friendly web applications.</p>
-            <div className="hero-actions"><a className="btn btn-primary" href="#work">Explore my work <ArrowUpRight size={17}/></a><a className="btn btn-ghost" href="mailto:itzshivamhere@gmail.com"><Mail size={16}/> Get in touch</a></div>
-            <div className="hero-meta"><span><MapPin size={14}/> Bengaluru, India</span><span className="meta-divider"/><span>Open to opportunities</span></div>
-          </div>
+       <div className="hero-grid">
+  <div className="hero-copy">
+    <div className="eyebrow">
+      <span className="live-dot" />
+      JAVA FULL STACK DEVELOPER
+      <span className="eyebrow-line" />
+    </div>
+
+    <h1>
+      Building digital
+      <br />
+      <span className="serif">experiences</span>
+      <br />
+      that <span className="gradient-text">work.</span>
+    </h1>
+
+    <p className="hero-sub">
+      I’m <strong>Shivam Kumar Singh</strong> — a developer focused on
+      building dependable backend systems and clean, user-friendly
+      web applications.
+    </p>
+
+    <div className="hero-actions">
+      <a className="btn btn-primary" href="#work">
+        Explore my work <ArrowUpRight size={17} />
+      </a>
+
+      <a
+        className="btn btn-ghost"
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=itzshivamhere@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <Mail size={16} /> Get in touch
+      </a>
+    </div>
+
+    <div className="hero-meta">
+      <span><MapPin size={14} /> Bengaluru, India</span>
+      <span className="meta-divider" />
+      <span>Open to opportunities</span>
+    </div>
+  </div>
           <div className="hero-art">
             <div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="orbit orbit-three"/>
             <div className="code-card"><div className="code-top"><div className="window-dots"><i/><i/><i/></div><span>developer.java</span><span className="code-lock">●</span></div><div className="code-body"><div><em>01</em><span className="code-purple">public class</span> <span className="code-yellow">Developer</span> {'{'}</div><div><em>02</em>&nbsp;&nbsp;<span className="code-purple">String</span> name = <span className="code-green">"Shivam"</span>;</div><div><em>03</em>&nbsp;&nbsp;<span className="code-purple">String</span> role = <span className="code-green">"Java Full Stack"</span>;</div><div><em>04</em>&nbsp;&nbsp;<span className="code-purple">String[]</span> focus = {'{'}</div><div><em>05</em>&nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">"Build"</span>, <span className="code-green">"Learn"</span>,</div><div><em>06</em>&nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">"Improve"</span></div><div><em>07</em>&nbsp;&nbsp;{'}'};</div><div><em>08</em> {'}'}</div></div><div className="code-bottom"><span><span className="live-dot"/> Available for new opportunities</span><span>JAVA · REACT</span></div></div>
